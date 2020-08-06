@@ -84,4 +84,4 @@ The repository for all fluff related to your character. You can even upload phot
 ![](https://i.imgur.com/4U2cMAF.png)  
 While you can add enemies and pets in this tab, most of your focus here will be spent on managing the loyalty/connection ratings of your contacts.
 #What Now?
-Congratulations, omae, you now know how to use chummer to make a runner rivaling any other! Now, just make sure it’s saved as created and posted on r/NeonChargen as per NA rules, and the Chargen team will get back to you ASAP. 
+Congratulations, omae, you now know how to use chummer to make a runner rivaling any other! Now, just make sure it’s saved *as created* and posted on r/NeonChargen as per NA rules, and the Chargen team will get back to you ASAP. 
