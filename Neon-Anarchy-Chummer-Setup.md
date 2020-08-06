@@ -1,4 +1,4 @@
-- Follow our **[Newbie’s Guide to Chummer](https://docs.google.com/document/d/1IJ_2FUG6wYoBcDDSdMDOu8TUDyX8Ud3048HrTXl5x08/edit)** as a general guide for Chummer installation and general guide on how to use Chummer.
+- Follow our **[Newbie’s Guide to Chummer](https://github.com/smarekp/NeonAnarchyChummer/wiki/Newbie's-Guide-to-Chummer)** as a general guide for Chummer installation and general guide on how to use Chummer.
 - Follow **[This Video Guide](https://drive.google.com/file/d/1UyI3ZGuWFZ3Nj-yFhkM9YCrEbGaOrluC/view)** on how to install our Chummer custom files.
 - Download Chummer v5.212.0 or a later version. Earlier versions don’t work well with our custom house rule files.
 - Download the **Neon Anarchy House Rules** folder **[Google drive](https://drive.google.com/drive/folders/1OGsaS8BzSKhYGpYyW9fB5RxzvSfhoAm5?usp=sharing)** or download the zip file of the **[latest release from Github](https://github.com/smarekp/NeonAnarchyChummer/releases)**.
