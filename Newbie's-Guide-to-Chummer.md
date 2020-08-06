@@ -72,7 +72,7 @@ What it sounds like--will track money spent on augmentations, essence loss (and 
 ![](https://i.imgur.com/eg8WKG7.png)  
 These tabs cover most of the things your character owns--from your commlink to your guns. Some of this was already showcased above in Martial Arts, but it is important to know that Cyberdeck ASDF stats and foci bound to your character are all managed in Street Gear. 
 
-*__***Big Tip!!!***__ That right click technique will also work for any mods you wanna buy for gear (weapons, armor, etc.) vehicles/drones, and most other things that’s relevant for:*
+*__***Big Tip!!!***__ That right click technique will also work for any mods you wanna buy for gear (weapons, armor, etc.) vehicles/drones, and most other things that’s relevant for:*  
 ![](https://i.imgur.com/Gr2v52R.png)  
 ![](https://i.imgur.com/z4yniAQ.png)  
 ![](https://i.imgur.com/YBrJyl7.png)  
